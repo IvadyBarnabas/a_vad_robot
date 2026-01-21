@@ -13,8 +13,8 @@ body {
 
 /* HERO */
 .hero {
-    height: 100vh;
-    background: url("hero.jpg") center / cover no-repeat;
+    height: 90vh;
+    background: url("header.png") no-repeat center center/cover;
     position: relative;
 }
 
@@ -97,19 +97,23 @@ body {
 
 .card {
     background: white;
-    color: #222;
-    padding: 25px;
-    border-radius: 15px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    overflow: hidden;
     transition: transform 0.3s;
+    max-width: 200px;
+    max-height: 300px;
 }
-
 .card:hover {
-    transform: translateY(-5px);
+    transform: translateY(-10px);
 }
-.card img{
-    max-height: 400px;
-    max-width: 100%;
+.card img {
+    max-width: 200px;
+    max-height: 300px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+    
 }
 
 /* FOOTER */
